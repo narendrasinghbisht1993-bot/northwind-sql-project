@@ -18,4 +18,4 @@ This project is created to practice SQL concepts using the Northwind database.
 - Functions
 - Stored Procedures
 - Triggers
-- Data Analysis
+- Data Analysis      
